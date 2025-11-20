@@ -1,0 +1,169 @@
+:root  {
+    --primary-color-light: #f0f2f5;
+    --background-color-light: #ffffff;
+    --border-color-light: rgba(15, 15, 15, 0.788);
+    --label-color-light: #ddd;
+    --buttom-color-light: rgb(45, 146, 212);
+    --btn-hover-color-light:#a2cbf1;
+    --btn-edit-color-light: #555;
+    --btn-edit-hover-color-light: #e0e0e0;
+    --btn-delete-hover-color-light: #721c24; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+html, body {
+height: 100%;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+background-color: var(--primary-color-light);
+
+display: flex;
+justify-content: center;
+align-items: flex-start;
+padding-top: 1rem;
+}
+
+.container-create {
+    background: var(--background-color-light);
+    border: 2px solid var(--border-color-light);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.contact-list {
+    margin-bottom: 1rem;
+}
+
+.list-label label {
+display: block;
+margin-bottom: 5px;
+font-weight: bold;
+font-size: 20px;
+color: #333;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--label-color-light);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.button-create {
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.5rem;
+    transition: background-color 0.5s ease; transform: 0.2s;
+}
+
+.btn-create {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid var(--border-color-light);
+    border-radius: 10px;
+    background-color: var(--buttom-color-light);
+    color: var(--background-color-light);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-create:hover {
+    background-color: var(--btn-hover-color-light);
+}
+
+.container-list {
+    margin-top: 1rem;
+    border: 1px solid var(--border-color-light);
+    border-radius: 10px;
+    padding: 1.5rem;
+    max-height: 40vh;
+    overflow: auto;
+}
+
+.Contact-List {
+    list-style: none;
+}
+
+.contact-item {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: 1fr;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 10px;
+}
+
+.contact-item-button {
+    display: flex;
+    gap: 5px;
+}
+
+.contact-item input[readonly] {
+    flex-grow: 1;
+    background-color: var(--background-color-light);
+    border: 1px solid var(--border-color-light);
+}
+
+.button-edit, .button-delete {
+    background: var(--background-color-light);
+    border: 1px solid var(--border-color-light);
+    color: var(--btn-edit-color-light);
+    flex-shrink: 0; 
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.button-edit:hover {
+    background: var(--btn-edit-hover-color-light);
+    color: var(--buttom-color-light);
+}
+
+.button-delete:hover {
+    background-color: var(--btn-delete-hover-color-light);
+    color: var(--btn-delete-hover-color-light);
+    border-color: var(--btn-delete-hover-color-light);
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 10px; 
+    }
+
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.3rem;
+    }
+
+    .contact-item {
+        flex-wrap: wrap; 
+    }
+
+    .contact-item input {
+        flex-basis: 100%;
+        margin-bottom: 5px;
+    }
+
+    .btn-edit, .btn-delete {
+        flex-grow: 1;
+        flex-basis: 48%;
+    }
+}

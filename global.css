@@ -1,0 +1,37 @@
+*,
+:root  {
+
+    color-scheme: light dark;
+
+    --primary-color-light: #f0f2f5;
+    --background-color-light: #ffffff;
+    --border-color-light: rgba(15, 15, 15, 0.788);
+    --label-color-light: #ddd;
+    --buttom-color-light: rgb(45, 146, 212);
+    --btn-hover-color-light:#a2cbf1;
+    --btn-edit-color-light: #555;
+    --btn-edit-hover-color-light: #e0e0e0;
+    --btn-delete-hover-color-light: #f0162b; 
+
+
+    --primary-color-dark: rgb(95, 95, 95);
+    --background-color-dark: rgb(44, 44, 44);
+    --border-color-dark: rgb(0, 0, 0);
+    --label-color-dark: rgb(0, 0, 0);
+    --buttom-color-dark: rgb(23, 63, 243);
+    --btn-hover-color-dark: rgb(46, 152, 184);
+    --btn-edit-color-dark: rgba(114, 114, 114, 0.705);
+    --btn-edit-hover-color-dark: rgba(209, 209, 209, 0.692);
+    --btn-delete-hover-color-dark: rgb(231, 40, 40);
+
+    
+    --primary-color: light-dark(var(--primary-color-light),var(--primary-color-dark));
+    --background-color: light-dark (var(--background-color-light),var(--background-color-dark));
+    --border-color: light-dark (var(--border-color-light),var(--border-color-dark));
+    --label-color: light-dark (var(--label-color-light),var(--label-color-dark));
+    --buttom-color: light-dark (var(--buttom-color-light),var(--buttom-color-dark));
+    --btn-hover-color: light-dark (var(--btn-hover-color-light),var(--btn-hover-color-dark));
+    --btn-edit-color: light-dark (var(--btn-edit-color-light),var(--btn-edit-color-dark));
+    --btn-edit-hover-color: light-dark (var(--btn-edit-hover-color-light),var(--btn-edit-hover-color-dark));
+    --btn-delete-hover-color: light-dark (var(--btn-delete-hover-color-light),var(--btn-delete-hover-color-dark));
+}
